@@ -4,8 +4,8 @@ Entry for make.fun bounty `u-hamsyh-one-liner-roast-tech-startup-pitches-2887dd8
 
 ## The line
 
-> Thrilled to announce our $12M seed round to build the AI that writes the pitch decks that raise the next $12M seed round.
+> We grew 400% this quarter — from one user to five, and four of them are our co-founders.
 
 ## Backup line
 
-> We're pre-revenue, post-hype, and our entire moat is a waitlist of 400 people who signed up for the free t-shirt.
+> Thrilled to announce our $12M seed round to build the AI that writes the pitch decks that raise our next $12M seed round.
